@@ -1,16 +1,16 @@
 {
   "name": "studio-capture-service",
-  "version": "1.0.0",
-  "description": "Playwright mobile flaw detector and side-by-side screenshot stitcher",
+  "version": "2.0.0",
+  "description": "Stateless SSRF-guarded Playwright mobile flaw detector and Sharp stitcher",
   "main": "index.js",
   "type": "module",
   "scripts": {
     "start": "node index.js"
   },
   "dependencies": {
+    "express": "^4.21.2",
     "playwright": "^1.49.0",
     "sharp": "^0.33.5",
-    "pg-boss": "^10.1.2",
     "dotenv": "^16.4.7"
   }
 }
